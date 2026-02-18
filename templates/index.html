@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Car Price Prediction</title>
+</head>
+<body>
+    <h2>Car Price Prediction</h2>
+
+    <form action="/predict" method="post">
+
+        Present Price: <input type="text" name="Present_Price"><br><br>
+        Kms Driven: <input type="text" name="Kms_Driven"><br><br>
+        Owner (0/1/2): <input type="text" name="Owner"><br><br>
+        Year: <input type="text" name="Year"><br><br>
+
+        Fuel Type (Petrol=0, Diesel=1, CNG=2): 
+        <input type="text" name="Fuel_Type"><br><br>
+
+        Seller Type (Dealer=0, Individual=1): 
+        <input type="text" name="Seller_Type"><br><br>
+
+        Transmission (Manual=0, Automatic=1): 
+        <input type="text" name="Transmission"><br><br>
+
+        <button type="submit">Predict Price</button>
+    </form>
+
+    <h3>{{ prediction_text }}</h3>
+
+</body>
+</html>
